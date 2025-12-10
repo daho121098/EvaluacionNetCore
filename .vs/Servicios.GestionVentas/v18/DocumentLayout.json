@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\repositorios\\repositorioproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\repositorios\\repositorioproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\controllers\\ventascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\contexto\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\contexto\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\clases\\ventashub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\clases\\ventashub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\clases\\ventacreardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\clases\\ventacreardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\clases\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\clases\\venta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\clases\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\clases\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\clases\\servicioventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\clases\\servicioventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\clases\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\clases\\detalleventa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\interfaces\\iservicioventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\interfaces\\iservicioventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\repositorios\\repositorioventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\repositorios\\repositorioventas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\servicios.gestionventas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\servicios.gestionventas.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|c:\\users\\denilson hi\\documents\\evaluacion con docker\\servicios.gestionventas\\servicios.gestionventas\\clases\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B46FC9D7-B327-434B-83AF-5D591D7D8324}|Servicios.GestionVentas\\Servicios.GestionVentas.csproj|solutionrelative:servicios.gestionventas\\clases\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VentaCrearDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\VentaCrearDTO.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Clases\\VentaCrearDTO.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\VentaCrearDTO.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Clases\\VentaCrearDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Contexto\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Contexto\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Contexto\\AppDbContext.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Contexto\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VentasController.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Controllers\\VentasController.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Controllers\\VentasController.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Controllers\\VentasController.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Controllers\\VentasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Program.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Program.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Program.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwB8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepositorioProductos.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Repositorios\\RepositorioProductos.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Repositorios\\RepositorioProductos.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Repositorios\\RepositorioProductos.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Repositorios\\RepositorioProductos.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VentasHub.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\VentasHub.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Clases\\VentasHub.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\VentasHub.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Clases\\VentasHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Venta.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\Venta.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Clases\\Venta.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\Venta.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Clases\\Venta.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Clases\\UnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\UnitOfWork.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Clases\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ServicioVentas.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\ServicioVentas.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Clases\\ServicioVentas.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\ServicioVentas.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Clases\\ServicioVentas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DetalleVenta.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\DetalleVenta.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Clases\\DetalleVenta.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\DetalleVenta.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Clases\\DetalleVenta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IServicioVentas.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Interfaces\\IServicioVentas.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Interfaces\\IServicioVentas.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Interfaces\\IServicioVentas.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Interfaces\\IServicioVentas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RepositorioVentas.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Repositorios\\RepositorioVentas.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Repositorios\\RepositorioVentas.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Repositorios\\RepositorioVentas.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Repositorios\\RepositorioVentas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Servicios.GestionVentas.csproj",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Servicios.GestionVentas.csproj",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Servicios.GestionVentas.csproj",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Servicios.GestionVentas.csproj",
+              "RelativeToolTip": "Servicios.GestionVentas\\Servicios.GestionVentas.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-10T05:35:48.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\Producto.cs",
+              "RelativeDocumentMoniker": "Servicios.GestionVentas\\Clases\\Producto.cs",
+              "ToolTip": "C:\\Users\\Denilson Hi\\Documents\\Evaluacion con docker\\Servicios.GestionVentas\\Servicios.GestionVentas\\Clases\\Producto.cs",
+              "RelativeToolTip": "Servicios.GestionVentas\\Clases\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T05:35:48.912Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
